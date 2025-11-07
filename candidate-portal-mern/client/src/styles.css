@@ -1,0 +1,10 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  max-width: 700px;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 12px;
+}
